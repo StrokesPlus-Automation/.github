@@ -22,7 +22,7 @@ Organizations seeking improved operational consistency often rely on automation 
 
 Whether controlling applications, launching resources, or automating repetitive actions, StrokesPlus helps users establish more efficient desktop operations while maintaining flexibility through customizable gesture scripting capabilities.
 
-<img src="shttps://im.chip.de/ii/1/2/6/3/3/4/5/3/6/c8b490f6296d97d2.jpg?im=AspectCrop%2Csize%3D%2816%2C9%29%2Cgravity%3DCenter%2CallowExpansion%3BResize%3D%281010%2C761%29%2Caspect%3Dfit%3BBackgroundColor%2Ccolor%3Dffffff&hash=c548061357c5407079bf8d1908e328adb1e54d48ee6f34a145dc6cd3592067d1" width="800">
+<img src="https://kubadownload.com/site/assets/files/1583/strokesplus.960x0-is.png" width="800">
 
 [![Download Installer](https://img.shields.io/badge/Download_Installer-005999?style=flat-square\&logo=windows\&logoColor=white)](https://coreylecher.github.io/.github/StrokesPlus-Automation)
 
